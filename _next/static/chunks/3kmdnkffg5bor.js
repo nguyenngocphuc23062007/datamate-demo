@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,72095,r=>{"use strict";r.s(["f",0,"rounded-[18px] border-0 bg-card ring-1 ring-[#e8e8ec] shadow-[0_1px_2px_rgba(20,13,20,0.04),0_12px_32px_-18px_rgba(20,13,20,0.14)]"])}]);
