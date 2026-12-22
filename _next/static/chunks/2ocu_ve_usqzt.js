@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,72095,r=>{"use strict";r.s(["f",0,"rounded-2xl bg-card text-card-foreground ring-1 ring-foreground/10"])}]);
